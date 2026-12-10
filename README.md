@@ -90,12 +90,3 @@ LLM과 RAG, AI Agent를 활용해 사용자의 문제를 해결하는 서비스�
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
 ---
-
-## 📊 GitHub
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=whitehole17&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=whitehole17&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
